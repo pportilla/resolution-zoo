@@ -1,0 +1,15 @@
+[{
+  "dimension": 2,
+  "variables": ["x", "y", "z"],
+  "entries": [
+    {"id": "s-weight-nine-square-1-24-12-9", "name": "Square of a form of weight nine · t = 1 with powers (24,12,9)", "equation": "(z^3+z*y^3+x^9+x*y^4)^2+y^12+4*x^24+z^9", "labels": ["Newton degenerate", "Nonreduced tangent cone", "Higher-order perturbation"]},
+    {"id": "s-weight-nine-square-0-21-11-7", "name": "Square of a form of weight nine · t = 0 with powers (21,11,7)", "equation": "(z^3+x^9+x*y^4)^2+x^21+2*y^11+z^7", "labels": ["Newton degenerate", "Nonreduced tangent cone", "Higher-order perturbation"]},
+    {"id": "s-fermat-cubic-two-squares", "name": "Doubled Fermat cubic with a squared binary form of degree 4", "equation": "(x^3+y^3+z^3)^2+(y^4+z^4)^2+(x^9+2*y^9+3*z^9)", "labels": ["Double tangent cone", "Newton degenerate"]},
+    {"id": "s-fermat-quartic-double-gap-3", "name": "Doubled Fermat quartic with a degree-11 perturbation", "equation": "(x^4+y^4+z^4)^2+(x^11+2*y^11+3*z^11)", "labels": ["Double tangent cone", "Newton degenerate"]},
+    {"id": "s-fermat-quartic-two-squares", "name": "Doubled Fermat quartic with a squared binary form of degree 5", "equation": "(x^4+y^4+z^4)^2+(y^5+z^5)^2+(x^11+2*y^11+3*z^11)", "labels": ["Double tangent cone", "Newton degenerate"]},
+    {"id": "s-fermat-cubic-quadruple", "name": "Fourth power of a Fermat cubic with a mixed term", "equation": "(x^3+y^3+z^3)^4+x^4*(x^3+y^3+z^3)^3+(x^16+2*y^16+3*z^16)", "labels": ["Nonreduced tangent cone", "Newton degenerate"]},
+    {"id": "s-fermat-cubic-double-x8", "name": "Doubled Fermat cubic with an eighth power and a degree-nine perturbation", "equation": "(x^3+y^3+z^3)^2+2*x^8+(x^9+2*y^9+3*z^9)", "labels": ["Double tangent cone", "Newton degenerate"]},
+    {"id": "s-double-face-octic-z5", "name": "Quintic cover of a perturbed doubled (3,4) cusp", "equation": "z^5+(y^3-x^4)^2+x^7*y", "labels": ["Newton degenerate", "Cyclic cover"]},
+    {"id": "s-triple-cusp-z3", "name": "Cubic cover of a perturbed tripled (2,3) cusp", "equation": "z^3+(y^2-x^3)^3+x^10", "labels": ["Newton degenerate", "Cyclic cover"]}
+  ]
+}]
