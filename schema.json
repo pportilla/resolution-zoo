@@ -34,6 +34,18 @@
         "entries": {"type": "array", "items": {"$ref": "#/$defs/entry", "unevaluatedProperties": false}}
       }
     },
+    "intrinsicCurve": {
+      "type": "object",
+      "description": "A vertex on the resolved surface. Both values are null when unavailable, including for curves extending beyond the fibre over the origin.",
+      "required": ["self_intersection", "genus"],
+      "oneOf": [
+        {"properties": {
+          "self_intersection": {"type": "integer", "maximum": -1, "description": "Degree of the normal bundle on this resolved surface."},
+          "genus": {"type": "integer", "minimum": 0, "description": "Geometric genus of the smooth exceptional curve."}
+        }},
+        {"properties": {"self_intersection": {"type": "null"}, "genus": {"type": "null"}}}
+      ]
+    },
     "complex": {
       "type": "object", "required": ["status", "vertices", "cells", "convention"],
       "properties": {
@@ -92,7 +104,15 @@
       }
     },
     "record": {
-      "allOf": [{"$ref": "#/$defs/entry"}],
+      "allOf": [
+        {"$ref": "#/$defs/entry"},
+        {
+          "if": {"properties": {"dimension": {"const": 2}}},
+          "then": {"properties": {"intrinsic": {"properties": {"dual_complex": {"properties": {
+            "vertices": {"items": {"$ref": "#/$defs/intrinsicCurve"}}
+          }}}}}}
+        }
+      ],
       "type": "object", "unevaluatedProperties": false,
       "required": ["schema_version", "origin", "base_field", "geometric_field", "invariants", "intrinsic", "embedded", "zeta", "source"],
       "properties": {
