@@ -125,7 +125,13 @@
             "milnor_number": {"$ref": "#/$defs/localNumber"}, "tjurina_number": {"$ref": "#/$defs/localNumber"}
           }
         },
-        "intrinsic": {"$ref": "#/$defs/resolution"}, "embedded": {"$ref": "#/$defs/resolution"},
+        "intrinsic": {
+          "$ref": "#/$defs/resolution",
+          "properties": {
+            "equation": {"type": "string", "minLength": 1, "description": "Reduced local equation used in the intrinsic calculation when the displayed divisor has repeated components."}
+          }
+        },
+        "embedded": {"$ref": "#/$defs/resolution"},
         "zeta": {
           "type": "object", "required": ["monodromy", "topological"],
           "properties": {
@@ -134,7 +140,12 @@
             "pole_check": {"type": "object", "required": ["status"]}
           }
         },
-        "source": {"type": "object", "required": ["solver", "record_version", "search", "compute", "method"]}
+        "source": {
+          "type": "object", "required": ["solver", "record_version", "search", "compute", "method"],
+          "properties": {
+            "intrinsic_method": {"type": "string", "description": "Requested method for the intrinsic resolution when specified separately. The intrinsic engine identifies the construction used."}
+          }
+        }
       }
     }
   }
