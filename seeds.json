@@ -4105,7 +4105,8 @@
     {"id": "t3-diagonal-2347", "name": "Brieskorn–Pham threefold of exponents 2, 3, 4 and 7", "equation": "x^2+y^3+z^4+t^7", "labels": ["Quasi-homogeneous", "Suspension", "Thom–Sebastiani sum", "Brieskorn–Pham"]},
     {"id": "t3-rational-pinch-linear-pair", "name": "Pinch point with rational coefficients in linear coordinates", "equation": "(2/17)*z^2-(9/11)*y^2*(t-x)", "labels": ["Pinch point", "Hidden coordinates"]},
     {"id": "t3-plane-conic-sextic", "name": "Plane and quadric in a cubic tangent cone", "equation": "x*(y^2+z^2+t^2)+x^4+y^6+z^6+t^6", "labels": ["Newton polyhedron"], "seconds": 90},
-    {"id": "t3-nodal-cubic-mixed-higher", "name": "Nodal cubic tangent cone with terms of degrees five and six", "equation": "x^3+2*y^3-3*z^3-3*t^2*(x+2*y-3*z)+t^4*(x+t)+t^6", "labels": ["Newton polyhedron"], "intrinsic_method": "strict-transform", "seconds": 28}
+    {"id": "t3-nodal-cubic-mixed-higher", "name": "Nodal cubic tangent cone with terms of degrees five and six", "equation": "x^3+2*y^3-3*z^3-3*t^2*(x+2*y-3*z)+t^4*(x+t)+t^6", "labels": ["Newton polyhedron"], "intrinsic_method": "strict-transform", "seconds": 28},
+    {"id": "t3-double-quadric-quintic-sextic", "name": "Double quadric with diagonal quintic and sextic terms", "equation": "(x*y-z*t)^2+x^5+y^5+z^5+t^5+x^6+2*y^6+3*z^6+5*t^6", "labels": ["Nonreduced tangent cone"], "intrinsic_method": "strict-transform", "seconds": 300}
   ]
 }, {
   "dimension": 4,
