@@ -4103,7 +4103,9 @@
     {"id": "t3-quadratic-transverse-cubic", "name": "Quadratic term and a cubic with a common linear factor", "equation": "z^2+y*(x*z+y*t)", "labels": ["Newton polyhedron"]},
     {"id": "t3-triple-pencil-two-axes", "name": "Three concurrent lines times two coordinate factors", "equation": "x*y*z*t*(x+y)", "labels": ["Homogeneous", "Quasi-homogeneous", "Reducible", "Hyperplane arrangement"]},
     {"id": "t3-diagonal-2347", "name": "Brieskorn–Pham threefold of exponents 2, 3, 4 and 7", "equation": "x^2+y^3+z^4+t^7", "labels": ["Quasi-homogeneous", "Suspension", "Thom–Sebastiani sum", "Brieskorn–Pham"]},
-    {"id": "t3-rational-pinch-linear-pair", "name": "Pinch point with rational coefficients in linear coordinates", "equation": "(2/17)*z^2-(9/11)*y^2*(t-x)", "labels": ["Pinch point", "Hidden coordinates"]}
+    {"id": "t3-rational-pinch-linear-pair", "name": "Pinch point with rational coefficients in linear coordinates", "equation": "(2/17)*z^2-(9/11)*y^2*(t-x)", "labels": ["Pinch point", "Hidden coordinates"]},
+    {"id": "t3-plane-conic-sextic", "name": "Plane and quadric in a cubic tangent cone", "equation": "x*(y^2+z^2+t^2)+x^4+y^6+z^6+t^6", "labels": ["Newton polyhedron"], "seconds": 90},
+    {"id": "t3-nodal-cubic-mixed-higher", "name": "Nodal cubic tangent cone with terms of degrees five and six", "equation": "x^3+2*y^3-3*z^3-3*t^2*(x+2*y-3*z)+t^4*(x+t)+t^6", "labels": ["Newton polyhedron"], "intrinsic_method": "strict-transform", "seconds": 28}
   ]
 }, {
   "dimension": 4,
